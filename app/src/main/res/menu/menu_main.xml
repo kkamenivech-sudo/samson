@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_new_group"
+        android:icon="@drawable/ic_new_group"
+        android:title="@string/new_group"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_groups_toggle"
+        android:checkable="true"
+        android:title="@string/groups_feature"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_permissions"
+        android:title="@string/check_permissions"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_battery"
+        android:title="@string/battery"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Будильники</string>
+
+    <!-- Главный экран -->
+    <string name="new_alarm">Новый будильник</string>
+    <string name="edit_alarm">Будильник</string>
+    <string name="alarms_header">Будильники</string>
+    <string name="no_active">Все будильники выключены</string>
+    <string name="next_alarm">Будильник %s</string>
+    <string name="will_ring">Прозвенит %s</string>
+    <string name="empty">Будильников пока нет.\nНажмите +, чтобы добавить.</string>
+    <string name="battery">Работа в фоне (батарея)</string>
+    <string name="check_permissions">Проверить разрешения</string>
+    <string name="groups_feature">Группы будильников</string>
+
+    <!-- Выбор -->
+    <string name="selected_n">Выбрано: %d</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="to_group">Группа</string>
+    <string name="turn_on">Включить</string>
+    <string name="turn_off">Выключить</string>
+    <string name="delete">Удалить</string>
+    <string name="remove_from_group">Убрать из группы</string>
+    <string name="delete_alarms_q">Удалить выбранные будильники (%d)?</string>
+    <string name="delete_alarm_q">Удалить будильник?</string>
+
+    <!-- Группы -->
+    <string name="new_group">Добавить группу</string>
+    <string name="new_group_item">+ Новая группа</string>
+    <string name="group_default_name">Группа</string>
+    <string name="group_name_hint">Название группы</string>
+    <string name="no_group">Без группы</string>
+    <string name="group">Группа</string>
+    <string name="moved_to">Добавлено в «%s»</string>
+    <string name="add_new_alarm">Добавить новый будильник</string>
+    <string name="add_existing">Добавить существующий будильник</string>
+    <string name="add_to_group">Добавить в «%s»</string>
+    <string name="no_other_alarms">Других будильников нет</string>
+    <string name="add_ok">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="rename">Переименовать</string>
+    <string name="delete_group">Удалить группу</string>
+    <string name="group_no_alarms">В группе пока нет будильников</string>
+    <string name="group_summary">Включено %1$d из %2$d</string>
+    <string name="turn_all_on">Включить все</string>
+    <string name="turn_all_off">Выключить все</string>
+    <string name="group_empty_hint">Нажмите +, чтобы добавить\nновый или существующий будильник</string>
+    <string name="delete_group_q">Удалить группу «%s»?</string>
+    <string name="delete_group_msg">Что сделать с будильниками из этой группы?</string>
+    <string name="keep_alarms">Оставить будильники</string>
+    <string name="delete_with_alarms">Удалить всё</string>
+
+    <!-- Время -->
+    <string name="in_dh">через %1$d д %2$d ч</string>
+    <string name="in_hm">через %1$d ч %2$d мин</string>
+    <string name="in_m">через %d мин</string>
+    <string name="in_less_min">меньше чем через минуту</string>
+    <string name="once">Один раз</string>
+    <string name="every_day">Каждый день</string>
+    <string name="weekdays">Будни</string>
+    <string name="weekends">Выходные</string>
+    <string-array name="days_short">
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+        <item>Вс</item>
+    </string-array>
+
+    <!-- Редактор -->
+    <string name="repeat">Повтор</string>
+    <string name="label_hint">Название</string>
+    <string name="sound">Мелодия</string>
+    <string name="sound_default">По умолчанию</string>
+    <string name="sound_custom">Выбранная мелодия</string>
+    <string name="no_picker">Не удалось открыть выбор мелодии</string>
+    <string name="vibration">Вибрация</string>
+    <string name="math_title">Точно проснуться</string>
+    <string name="math_desc">Чтобы выключить будильник, нужно решить простой пример</string>
+    <string name="math_badge">🧮 пример</string>
+    <string name="snooze_interval">Отложить на</string>
+    <string name="minutes_n">%d мин</string>
+    <string name="save">Сохранить</string>
+
+    <!-- Звонок -->
+    <string name="snooze">Отложить</string>
+    <string name="snooze_n">Отложить на %d мин</string>
+    <string name="dismiss">Выключить</string>
+    <string name="alarm_ringing">Будильник</string>
+    <string name="good_morning">Доброе утро! ☀️</string>
+    <string name="channel_name">Звонящий будильник</string>
+    <string name="math_hint">Реши пример, чтобы выключить</string>
+    <string name="math_question">%s = ?</string>
+    <string name="math_wrong">Не то! Вот другой пример 💫</string>
+    <string name="math_notification">Откройте и решите пример, чтобы выключить</string>
+
+    <!-- Виджет -->
+    <string name="widget_desc">Включение и выключение группы будильников одним нажатием</string>
+    <string name="widget_pick_group">Группа для виджета</string>
+    <string name="widget_need_group">Сначала создайте группу в приложении</string>
+    <string name="widget_no_group">Группа удалена</string>
+    <string name="widget_tap_to_open">Нажмите, чтобы открыть</string>
+    <string name="widget_turned_on">«%s»: все включены</string>
+    <string name="widget_turned_off">«%s»: все выключены</string>
+    <string name="on">ВКЛ</string>
+    <string name="off">ВЫКЛ</string>
+
+    <!-- Разрешения -->
+    <string name="perm_title">Нужно разрешение</string>
+    <string name="perm_exact">Чтобы будильники звонили точно вовремя, разрешите приложению «Будильники и напоминания».</string>
+    <string name="perm_fullscreen">Чтобы будильник открывался на весь экран (и на заблокированном телефоне), разрешите полноэкранные уведомления.</string>
+    <string name="perm_all_ok">Все разрешения выданы 👍</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="later">Позже</string>
+</resources>

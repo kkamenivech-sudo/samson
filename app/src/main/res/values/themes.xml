@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Пастельная палитра -->
+    <color name="launcher_bg">#FFFFD6EC</color>
+    <color name="ink">#FF5B3A73</color>
+    <color name="ink_soft">#FF9A7BAE</color>
+    <color name="pink">#FFE85DA8</color>
+    <color name="lavender">#FF8C6BE0</color>
+    <color name="bg">#FFFFF6FB</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="card_stroke">#FFF6D3EA</color>
+    <color name="error_red">#FFE5484D</color>
+    <color name="pastel_pink">#FFFFD6EC</color>
+    <color name="pastel_lavender">#FFE5DBFF</color>
+    <color name="pastel_mint">#FFCFF5E7</color>
+    <color name="pastel_sky">#FFD3EBFF</color>
+    <color name="pastel_peach">#FFFFE3CC</color>
+
+    <style name="Theme.AlarmGroups" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pink</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorPrimaryContainer">#FFFFD6EC</item>
+        <item name="colorOnPrimaryContainer">#FF5B1640</item>
+        <item name="colorSecondary">@color/lavender</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE9E0FF</item>
+        <item name="colorOnSecondaryContainer">#FF3A2370</item>
+        <item name="colorTertiary">#FF3FB8A0</item>
+        <item name="colorSurface">@color/bg</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/ink_soft</item>
+        <item name="colorOutline">#FFE7C7E0</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">#FFFFE6F4</item>
+        <item name="android:navigationBarColor">#FFEAF6FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.AlarmGroups.Transparent">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <style name="Toolbar.Pastel" parent="">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextColor">@color/ink</item>
+    </style>
+</resources>
