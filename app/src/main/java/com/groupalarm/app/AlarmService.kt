@@ -206,7 +206,11 @@ class AlarmService : Service() {
     private fun stopRinging(snooze: Boolean) {
         val id = currentId
         if (snooze && id != -1L) {
-            Store.load(this).alarm(id)?.let { Scheduler.snooze(this, it) }
+            Store.load(this).alarm(id)?.let {
+                val at = Scheduler.snooze(this, it)
+                // Уведомление «Отложено до …» остаётся в шторке, пока будильник не зазвонит снова
+                SnoozeNotifier.show(this, it, at)
+            }
         }
         stopPlayback()
         finishService()

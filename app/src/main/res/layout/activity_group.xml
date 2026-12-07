@@ -27,22 +27,25 @@
             app:cardElevation="0dp"
             app:strokeWidth="0dp">
 
-            <FrameLayout
+            <RelativeLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
 
                 <ImageView
                     android:layout_width="match_parent"
-                    android:layout_height="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/headerBody"
+                    android:layout_alignBottom="@id/headerBody"
                     android:importantForAccessibility="no"
                     android:scaleType="centerCrop"
                     android:src="@drawable/art_sparkles" />
 
                 <LinearLayout
+                    android:id="@+id/headerBody"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:padding="18dp">
+                    android:padding="16dp">
 
                     <TextView
                         android:id="@+id/summary"
@@ -61,21 +64,34 @@
                             android:id="@+id/btnAllOff"
                             style="@style/Widget.Material3.Button.OutlinedButton"
                             android:layout_width="0dp"
-                            android:layout_height="wrap_content"
+                            android:layout_height="48dp"
                             android:layout_marginEnd="6dp"
                             android:layout_weight="1"
-                            android:text="@string/turn_all_off" />
+                            android:autoSizeMaxTextSize="15sp"
+                            android:autoSizeMinTextSize="10sp"
+                            android:autoSizeTextType="uniform"
+                            android:maxLines="1"
+                            android:paddingStart="8dp"
+                            android:paddingEnd="8dp"
+                            android:text="@string/turn_all_off"
+                            app:strokeColor="@color/primary" />
 
                         <com.google.android.material.button.MaterialButton
                             android:id="@+id/btnAllOn"
                             android:layout_width="0dp"
-                            android:layout_height="wrap_content"
+                            android:layout_height="48dp"
                             android:layout_marginStart="6dp"
                             android:layout_weight="1"
+                            android:autoSizeMaxTextSize="15sp"
+                            android:autoSizeMinTextSize="10sp"
+                            android:autoSizeTextType="uniform"
+                            android:maxLines="1"
+                            android:paddingStart="8dp"
+                            android:paddingEnd="8dp"
                             android:text="@string/turn_all_on" />
                     </LinearLayout>
                 </LinearLayout>
-            </FrameLayout>
+            </RelativeLayout>
         </com.google.android.material.card.MaterialCardView>
     </com.google.android.material.appbar.AppBarLayout>
 
@@ -106,7 +122,7 @@
         android:layout_gravity="bottom|end"
         android:layout_margin="22dp"
         android:contentDescription="@string/add_new_alarm"
-        app:backgroundTint="@color/pink"
+        app:backgroundTint="@color/primary"
         app:srcCompat="@drawable/ic_add"
         app:tint="#FFFFFFFF" />
 

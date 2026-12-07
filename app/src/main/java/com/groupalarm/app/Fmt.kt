@@ -12,6 +12,9 @@ object Fmt {
         return DateFormat.getTimeFormat(ctx).format(c.time)
     }
 
+    fun timeOf(ctx: Context, millis: Long): String =
+        DateFormat.getTimeFormat(ctx).format(java.util.Date(millis))
+
     fun days(ctx: Context, a: Alarm): String {
         val names = ctx.resources.getStringArray(R.array.days_short)
         return when (a.days) {

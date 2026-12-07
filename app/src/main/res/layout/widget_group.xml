@@ -12,7 +12,7 @@
         android:layout_width="44dp"
         android:layout_height="28dp"
         android:importantForAccessibility="no"
-        android:src="@drawable/art_rainbow" />
+        android:src="@drawable/art_sunset" />
 
     <LinearLayout
         android:layout_width="0dp"
@@ -28,7 +28,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="@string/groups_feature"
-            android:textColor="#FF5B3A73"
+            android:textColor="#FF5A2A35"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -39,7 +39,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:text="07:00  07:10  07:20"
-            android:textColor="#FF7E5F92"
+            android:textColor="#FF9A5A62"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -67,7 +67,7 @@
         android:paddingEnd="12dp"
         android:paddingBottom="6dp"
         android:text="@string/off"
-        android:textColor="#FF5B3A73"
+        android:textColor="#FF5A2A35"
         android:textSize="13sp"
         android:textStyle="bold"
         android:visibility="gone" />

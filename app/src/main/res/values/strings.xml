@@ -13,6 +13,10 @@
     <string name="battery">Работа в фоне (батарея)</string>
     <string name="check_permissions">Проверить разрешения</string>
     <string name="groups_feature">Группы будильников</string>
+    <string name="picture_pick">Своя картинка…</string>
+    <string name="picture_clear">Убрать свою картинку</string>
+    <string name="picture_set">Картинка установлена ✨</string>
+    <string name="picture_failed">Не получилось открыть картинку</string>
 
     <!-- Выбор -->
     <string name="selected_n">Выбрано: %d</string>
@@ -92,8 +96,11 @@
     <string name="alarm_ringing">Будильник</string>
     <string name="good_morning">Доброе утро! ☀️</string>
     <string name="channel_name">Звонящий будильник</string>
+    <string name="channel_snoozed">Отложенные будильники</string>
+    <string name="snoozed_title">Будильник отложен до %s</string>
+    <string name="snoozed_math">Зазвонит снова — выключить можно, только решив пример</string>
     <string name="math_hint">Реши пример, чтобы выключить</string>
-    <string name="math_question">%s = ?</string>
+    <string name="math_question">%s =</string>
     <string name="math_wrong">Не то! Вот другой пример 💫</string>
     <string name="math_notification">Откройте и решите пример, чтобы выключить</string>
 

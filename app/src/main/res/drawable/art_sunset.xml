@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="120dp" android:viewportWidth="200" android:viewportHeight="120">
+<group>
+<clip-path android:pathData="M44.00,60.00a56.00,56.00 0 1,0 112.00,0a56.00,56.00 0 1,0 -112.00,0z"/>
+<path android:fillColor="#FFFFE9B8" android:pathData="M44,4h112v34.1h-112z"/>
+<path android:fillColor="#FFFFD49A" android:pathData="M44,37.6h112v20.66h-112z"/>
+<path android:fillColor="#FFFFB98A" android:pathData="M44,57.76h112v15.06h-112z"/>
+<path android:fillColor="#FFFF9E86" android:pathData="M44,72.32h112v0.5h-112z"/>
+<path android:fillColor="#55FFFFFF" android:pathData="M76.58,74.43L48.48,72.32L76.58,70.21zM78.66,62.44L55.38,46.56L80.77,58.78zM86.46,53.09L74.24,27.70L90.12,50.98zM97.89,48.90L100.00,20.80L102.11,48.90zM109.88,50.98L125.76,27.70L113.54,53.09zM119.23,58.78L144.62,46.56L121.34,62.44zM123.42,70.21L151.52,72.32L123.42,74.43z"/>
+<path android:fillColor="#66FFE29A" android:pathData="M73.12,72.32a26.88,26.88 0 1,0 53.76,0a26.88,26.88 0 1,0 -53.76,0z"/>
+<path android:fillColor="#FFFFC23D" android:pathData="M79.84,72.32a20.16,20.16 0 1,0 40.32,0a20.16,20.16 0 1,0 -40.32,0z"/>
+<path android:fillColor="#FFFFD86E" android:pathData="M85.44,72.32a14.56,14.56 0 1,0 29.12,0a14.56,14.56 0 1,0 -29.12,0z"/>
+<path android:fillColor="#FFF2847C" android:pathData="M44,72.32h112v13.94h-112z"/>
+<path android:fillColor="#FFE7708A" android:pathData="M44,85.75999999999999h112v16.18h-112z"/>
+<path android:fillColor="#FFD4639A" android:pathData="M44,101.44h112v83.38h-112z"/>
+<path android:fillColor="#CCFFD86E" android:pathData="M72.98,76.94H127.02a0.98,0.98 0 0,1 0,1.96H72.98a0.98,0.98 0 0,1 0,-1.96z"/>
+<path android:fillColor="#CCFFD86E" android:pathData="M79.70,83.66H120.30a0.98,0.98 0 0,1 0,1.96H79.70a0.98,0.98 0 0,1 0,-1.96z"/>
+<path android:fillColor="#CCFFD86E" android:pathData="M85.30,90.38H114.70a0.98,0.98 0 0,1 0,1.96H85.30a0.98,0.98 0 0,1 0,-1.96z"/>
+<path android:fillColor="#CCFFD86E" android:pathData="M90.90,97.10H109.10a0.98,0.98 0 0,1 0,1.96H90.90a0.98,0.98 0 0,1 0,-1.96z"/>
+<path android:fillColor="#CCFFD86E" android:pathData="M95.38,103.82H104.62a0.98,0.98 0 0,1 0,1.96H95.38a0.98,0.98 0 0,1 0,-1.96z"/>
+<path android:fillColor="#E6FFF3EA" android:pathData="M57.61,37.99a5.04,5.04 0 1,0 10.08,0a5.04,5.04 0 1,0 -10.08,0zM62.14,35.47a7.06,7.06 0 1,0 14.11,0a7.06,7.06 0 1,0 -14.11,0zM71.22,37.99a5.04,5.04 0 1,0 10.08,0a5.04,5.04 0 1,0 -10.08,0z"/>
+<path android:fillColor="#E6FFF3EA" android:pathData="M117.61,44.41a4.03,4.03 0 1,0 8.06,0a4.03,4.03 0 1,0 -8.06,0zM121.24,42.39a5.64,5.64 0 1,0 11.29,0a5.64,5.64 0 1,0 -11.29,0zM128.49,44.41a4.03,4.03 0 1,0 8.06,0a4.03,4.03 0 1,0 -8.06,0z"/>
+<path android:strokeColor="#FFB0566A" android:strokeWidth="1.23" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M79.84,29.20q1.68,-2.35 3.36,0q1.68,-2.35 3.36,0"/>
+<path android:strokeColor="#FFB0566A" android:strokeWidth="1.23" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M87.68,24.16q1.68,-2.35 3.36,0q1.68,-2.35 3.36,0"/>
+</group>
+<path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.36" android:fillColor="#00000000" android:pathData="M44.00,60.00a56.00,56.00 0 1,0 112.00,0a56.00,56.00 0 1,0 -112.00,0z"/>
+<path android:fillColor="#FFFFC23D" android:pathData="M36.00,21.00L37.78,28.22L45.00,30.00L37.78,31.78L36.00,39.00L34.22,31.78L27.00,30.00L34.22,28.22zM166.00,17.00L167.39,22.61L173.00,24.00L167.39,25.39L166.00,31.00L164.61,25.39L159.00,24.00L164.61,22.61zM24.00,80.00L25.19,84.81L30.00,86.00L25.19,87.19L24.00,92.00L22.81,87.19L18.00,86.00L22.81,84.81zM178.00,84.00L179.58,90.42L186.00,92.00L179.58,93.58L178.00,100.00L176.42,93.58L170.00,92.00L176.42,90.42z"/>
+<path android:fillColor="#FFF28C82" android:pathData="M150.00,47.00L151.32,50.18L154.76,50.45L152.14,52.70L152.94,56.05L150.00,54.25L147.06,56.05L147.86,52.70L145.24,50.45L148.68,50.18zM52.00,56.00L53.06,58.54L55.80,58.76L53.71,60.56L54.35,63.24L52.00,61.80L49.65,63.24L50.29,60.56L48.20,58.76L50.94,58.54z"/>
+</vector>

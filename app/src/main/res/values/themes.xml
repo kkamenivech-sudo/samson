@@ -1,39 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Пастельная палитра -->
-    <color name="launcher_bg">#FFFFD6EC</color>
-    <color name="ink">#FF5B3A73</color>
-    <color name="ink_soft">#FF9A7BAE</color>
-    <color name="pink">#FFE85DA8</color>
-    <color name="lavender">#FF8C6BE0</color>
-    <color name="bg">#FFFFF6FB</color>
-    <color name="card">#FFFFFFFF</color>
-    <color name="card_stroke">#FFF6D3EA</color>
-    <color name="error_red">#FFE5484D</color>
-    <color name="pastel_pink">#FFFFD6EC</color>
-    <color name="pastel_lavender">#FFE5DBFF</color>
-    <color name="pastel_mint">#FFCFF5E7</color>
-    <color name="pastel_sky">#FFD3EBFF</color>
-    <color name="pastel_peach">#FFFFE3CC</color>
+    <!-- Тема «Закат»: золото, оранжевый, коралл, розовый -->
+    <color name="launcher_bg">#FFFFE6C7</color>
+    <color name="ink">#FF5A2A35</color>
+    <color name="ink_soft">#FFA0666E</color>
+    <color name="primary">#FFE8543F</color>
+    <color name="accent">#FFFFB627</color>
+    <color name="secondary">#FFF08A3C</color>
+    <color name="bg">#FFFFF6EC</color>
+    <color name="card">#FFFFFCF8</color>
+    <color name="card_stroke">#FFFADBC8</color>
+    <color name="error_red">#FFD62839</color>
+    <color name="sunset_gold">#FFFFEDB8</color>
+    <color name="sunset_peach">#FFFFDFC4</color>
+    <color name="sunset_coral">#FFFFD5CC</color>
+    <color name="sunset_rose">#FFFFDBE7</color>
+    <color name="sunset_dusk">#FFEEDDF3</color>
 
     <style name="Theme.AlarmGroups" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">@color/pink</item>
+        <item name="colorPrimary">@color/primary</item>
         <item name="colorOnPrimary">#FFFFFFFF</item>
-        <item name="colorPrimaryContainer">#FFFFD6EC</item>
-        <item name="colorOnPrimaryContainer">#FF5B1640</item>
-        <item name="colorSecondary">@color/lavender</item>
+        <item name="colorPrimaryContainer">#FFFFDDD2</item>
+        <item name="colorOnPrimaryContainer">#FF5A1A10</item>
+        <item name="colorSecondary">@color/secondary</item>
         <item name="colorOnSecondary">#FFFFFFFF</item>
-        <item name="colorSecondaryContainer">#FFE9E0FF</item>
-        <item name="colorOnSecondaryContainer">#FF3A2370</item>
-        <item name="colorTertiary">#FF3FB8A0</item>
+        <item name="colorSecondaryContainer">#FFFFE6BF</item>
+        <item name="colorOnSecondaryContainer">#FF5A3600</item>
+        <item name="colorTertiary">#FFD4639A</item>
         <item name="colorSurface">@color/bg</item>
         <item name="colorOnSurface">@color/ink</item>
         <item name="colorOnSurfaceVariant">@color/ink_soft</item>
-        <item name="colorOutline">#FFE7C7E0</item>
+        <item name="colorOutline">#FFEFC6B4</item>
         <item name="android:colorBackground">@color/bg</item>
         <item name="android:windowBackground">@drawable/bg_screen</item>
-        <item name="android:statusBarColor">#FFFFE6F4</item>
-        <item name="android:navigationBarColor">#FFEAF6FF</item>
+        <item name="android:statusBarColor">#FFFFEFD6</item>
+        <item name="android:navigationBarColor">#FFFFE4EE</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
     </style>
@@ -48,5 +49,10 @@
     <style name="Toolbar.Pastel" parent="">
         <item name="android:background">@android:color/transparent</item>
         <item name="titleTextColor">@color/ink</item>
+    </style>
+
+    <style name="Shape.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
     </style>
 </resources>

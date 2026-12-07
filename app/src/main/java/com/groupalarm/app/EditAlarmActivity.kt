@@ -123,9 +123,9 @@ class EditAlarmActivity : AppCompatActivity() {
         vibrate = findViewById(R.id.vibrate)
         vibrate.isChecked = a?.vibrate ?: true
 
-        // «Точно проснуться» — по умолчанию включено
+        // «Точно проснуться» — по умолчанию выключено
         math = findViewById(R.id.math)
-        math.isChecked = a?.mathChallenge ?: true
+        math.isChecked = a?.mathChallenge ?: false
 
         // Строка группы видна, только если группы включены в меню
         if (!s.groupsEnabled) findViewById<View>(R.id.groupRow).visibility = View.GONE

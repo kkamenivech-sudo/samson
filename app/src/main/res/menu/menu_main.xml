@@ -12,6 +12,14 @@
         android:title="@string/groups_feature"
         app:showAsAction="never" />
     <item
+        android:id="@+id/action_picture"
+        android:title="@string/picture_pick"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_clear_picture"
+        android:title="@string/picture_clear"
+        app:showAsAction="never" />
+    <item
         android:id="@+id/action_permissions"
         android:title="@string/check_permissions"
         app:showAsAction="never" />

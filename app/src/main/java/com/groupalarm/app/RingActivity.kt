@@ -10,6 +10,7 @@ import android.view.View
 import android.view.WindowManager
 import android.widget.Button
 import android.widget.GridLayout
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
@@ -51,6 +52,14 @@ class RingActivity : AppCompatActivity() {
         taskIndex = savedInstanceState?.getInt("task", -1) ?: -1
         typed = savedInstanceState?.getString("typed") ?: ""
         buildKeypad()
+        val bmp = CustomPicture.load(this)
+        if (bmp != null) {
+            findViewById<ImageView>(R.id.ringPicture).apply {
+                setImageBitmap(bmp)
+                visibility = View.VISIBLE
+            }
+            findViewById<View>(R.id.ringArt).visibility = View.GONE
+        }
 
         findViewById<Button>(R.id.btnSnooze).setOnClickListener { send(AlarmService.ACTION_SNOOZE) }
         findViewById<Button>(R.id.btnDismiss).setOnClickListener { send(AlarmService.ACTION_DISMISS) }
@@ -84,7 +93,7 @@ class RingActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnSnooze).text =
             getString(R.string.snooze_n, a?.snoozeMinutes ?: 5)
 
-        val challenge = a?.mathChallenge ?: true
+        val challenge = a?.mathChallenge ?: false
         findViewById<View>(R.id.mathCard).visibility = if (challenge) View.VISIBLE else View.GONE
         findViewById<View>(R.id.btnDismiss).visibility = if (challenge) View.GONE else View.VISIBLE
         if (challenge) {
@@ -102,7 +111,7 @@ class RingActivity : AppCompatActivity() {
     private fun buildKeypad() {
         val grid = findViewById<GridLayout>(R.id.keypad)
         val keys = listOf("1", "2", "3", "4", "5", "6", "7", "8", "9", "⌫", "0", "✓")
-        val margin = (4 * resources.displayMetrics.density).toInt()
+        val margin = (3 * resources.displayMetrics.density).toInt()
         keys.forEachIndexed { i, key ->
             val b = layoutInflater.inflate(R.layout.item_key, grid, false) as MaterialButton
             b.text = key

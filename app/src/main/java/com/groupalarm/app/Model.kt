@@ -34,7 +34,7 @@ data class Alarm(
     var ringtone: String? = null,
     var snoozeMinutes: Int = 5,
     /** «Точно проснуться»: выключить можно только решив пример. */
-    var mathChallenge: Boolean = true,
+    var mathChallenge: Boolean = false,
 ) {
     fun isRepeating(): Boolean = days != 0
     fun hasDay(i: Int): Boolean = (days and (1 shl i)) != 0
@@ -67,7 +67,7 @@ data class Alarm(
             vibrate = o.optBoolean("vibrate", true),
             ringtone = if (o.has("ringtone")) o.getString("ringtone") else null,
             snoozeMinutes = o.optInt("snooze", 5),
-            mathChallenge = o.optBoolean("math", true),
+            mathChallenge = o.optBoolean("math", false),
         )
     }
 }

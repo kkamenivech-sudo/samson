@@ -135,8 +135,8 @@ object Dialogs {
 
 object Palette {
     private val groupColors = intArrayOf(
-        R.color.pastel_pink, R.color.pastel_lavender, R.color.pastel_mint,
-        R.color.pastel_sky, R.color.pastel_peach,
+        R.color.sunset_gold, R.color.sunset_peach, R.color.sunset_coral,
+        R.color.sunset_rose, R.color.sunset_dusk,
     )
 
     fun group(ctx: Context, g: AlarmGroup): Int {

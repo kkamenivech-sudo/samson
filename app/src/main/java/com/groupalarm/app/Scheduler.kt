@@ -77,17 +77,22 @@ object Scheduler {
         }
     }
 
-    fun snooze(ctx: Context, a: Alarm) {
-        setAt(ctx, System.currentTimeMillis() + a.snoozeMinutes * 60_000L, pending(ctx, a.id, true))
+    /** Отложить; возвращает время, когда будильник зазвонит снова. */
+    fun snooze(ctx: Context, a: Alarm): Long {
+        val at = System.currentTimeMillis() + a.snoozeMinutes * 60_000L
+        setAt(ctx, at, pending(ctx, a.id, true))
+        return at
     }
 
     fun cancelSnooze(ctx: Context, id: Long) {
         ctx.getSystemService(AlarmManager::class.java).cancel(pending(ctx, id, true))
+        SnoozeNotifier.hide(ctx, id)
     }
 
     fun cancel(ctx: Context, id: Long) {
         val am = ctx.getSystemService(AlarmManager::class.java)
         am.cancel(pending(ctx, id, false))
         am.cancel(pending(ctx, id, true))
+        SnoozeNotifier.hide(ctx, id)
     }
 }

@@ -14,7 +14,9 @@ import android.provider.Settings
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
+import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
+import android.widget.ImageView
 import androidx.core.content.ContextCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
@@ -23,6 +25,8 @@ class MainActivity : BaseListActivity() {
     private lateinit var nextText: TextView
     private lateinit var emptyView: View
     private lateinit var btnGroup: Button
+    private lateinit var headerArt: ImageView
+    private lateinit var headerPicture: ImageView
 
     private val handler = Handler(Looper.getMainLooper())
     private val ticker = object : Runnable {
@@ -31,6 +35,19 @@ class MainActivity : BaseListActivity() {
             handler.postDelayed(this, 30_000L)
         }
     }
+
+    private val pickPicture =
+        registerForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
+            if (uri != null) {
+                if (CustomPicture.save(this, uri)) {
+                    Dialogs.toast(this, getString(R.string.picture_set))
+                } else {
+                    Dialogs.toast(this, getString(R.string.picture_failed))
+                }
+                updatePicture()
+                setNormalToolbar()
+            }
+        }
 
     private val notifPermission =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { checkSpecialPermissions() }
@@ -42,6 +59,9 @@ class MainActivity : BaseListActivity() {
         nextText = findViewById(R.id.nextAlarm)
         emptyView = findViewById(R.id.empty)
         btnGroup = findViewById(R.id.btnGroup)
+        headerArt = findViewById(R.id.headerArt)
+        headerPicture = findViewById(R.id.headerPicture)
+        updatePicture()
 
         fab.setOnClickListener { openEditor(null, null) }
 
@@ -80,6 +100,7 @@ class MainActivity : BaseListActivity() {
         val groupsOn = store().groupsEnabled
         toolbar.menu.findItem(R.id.action_groups_toggle)?.isChecked = groupsOn
         toolbar.menu.findItem(R.id.action_new_group)?.isVisible = groupsOn
+        toolbar.menu.findItem(R.id.action_clear_picture)?.isVisible = CustomPicture.exists(this)
     }
 
     override fun onNormalMenu(itemId: Int): Boolean {
@@ -91,6 +112,14 @@ class MainActivity : BaseListActivity() {
                 s.commit(this)
                 setNormalToolbar()
                 refresh()
+            }
+            R.id.action_picture -> pickPicture.launch(
+                PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+            )
+            R.id.action_clear_picture -> {
+                CustomPicture.clear(this)
+                updatePicture()
+                setNormalToolbar()
             }
             R.id.action_permissions -> checkSpecialPermissions(force = true)
             R.id.action_battery -> openBatterySettings()
@@ -128,6 +157,18 @@ class MainActivity : BaseListActivity() {
         adapter.submit(rows)
         emptyView.visibility = if (rows.isEmpty()) View.VISIBLE else View.GONE
         updateNext()
+    }
+
+    private fun updatePicture() {
+        val bmp = CustomPicture.load(this)
+        if (bmp != null) {
+            headerPicture.setImageBitmap(bmp)
+            headerPicture.visibility = View.VISIBLE
+            headerArt.visibility = View.GONE
+        } else {
+            headerPicture.visibility = View.GONE
+            headerArt.visibility = View.VISIBLE
+        }
     }
 
     private fun updateNext() {
