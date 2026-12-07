@@ -11,13 +11,36 @@ android {
         applicationId = "com.groupalarm.app"
         minSdk = 27
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        // Номер сборки на GitHub, чтобы каждая новая версия была «новее» предыдущей
+        val build = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
+        versionCode = build
+        versionName = "1.$build"
+    }
+
+    // Постоянная подпись: ключ и пароль приходят из секретов GitHub
+    // (KEYSTORE_B64, KEYSTORE_PASSWORD) и в репозитории не хранятся.
+    // С одним ключом новая версия ставится поверх старой, будильники сохраняются.
+    val keystore = file("budilniki.keystore")
+    val keystorePassword = System.getenv("KEYSTORE_PASSWORD")
+    val hasKey = keystore.exists() && !keystorePassword.isNullOrEmpty()
+    if (hasKey) {
+        signingConfigs {
+            create("shared") {
+                storeFile = keystore
+                storePassword = keystorePassword
+                keyAlias = "budilniki"
+                keyPassword = keystorePassword
+            }
+        }
     }
 
     buildTypes {
+        getByName("debug") {
+            if (hasKey) signingConfig = signingConfigs.getByName("shared")
+        }
         release {
             isMinifyEnabled = false
+            if (hasKey) signingConfig = signingConfigs.getByName("shared")
         }
     }
 
